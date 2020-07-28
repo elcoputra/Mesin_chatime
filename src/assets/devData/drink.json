@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "id": "111",
+      "name": "Tea Boing",
+      "LiquidId": "tea",
+      "toppingId": "buble",
+      "options": "NO_ICE"
+    },
+    {
+      "id": "222",
+      "name": "Susu Jely",
+      "LiquidId": "milk",
+      "toppingId": "jelly",
+      "options": "NO_ICE"
+    },
+    {
+      "id": "333",
+      "name": "Kopi Berumput",
+      "LiquidId": "Kopi",
+      "toppingId": "seaweed",
+      "options": "NO_ICE"
+    }
+  ]
+}

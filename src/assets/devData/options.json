@@ -1,0 +1,16 @@
+{
+  "data": [
+    {
+      "id": "111",
+      "name": "LESS_ICE"
+    },
+    {
+      "id": "222",
+      "name": "NO_ICE"
+    },
+    {
+      "id": "333",
+      "name": "NO_SUGAR"
+    }
+  ]
+}
