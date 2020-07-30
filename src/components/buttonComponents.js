@@ -7,7 +7,12 @@ import {buttonPrimary, buttonSecondary, circleButton} from '../config/theme';
 
 export const ButtonPrimary = (props) => {
   return (
-    <Button onPress={props.pressed} title={props.title} {...buttonPrimary} />
+    <Button
+      onPress={props.pressed}
+      title={props.title}
+      {...buttonPrimary}
+      disabled={props.disabled}
+    />
   );
 };
 

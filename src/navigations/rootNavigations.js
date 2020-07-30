@@ -12,7 +12,11 @@ import {createStackNavigator} from '@react-navigation/stack';
 
 // Navigations type
 const HomeStack = createStackNavigator();
+
+import {useStore} from 'easy-peasy';
+
 const RootNavigations = (props) => {
+  const isLogin = useStore((state) => state.isLogin);
   return (
     <>
       <StatusBar
@@ -20,27 +24,29 @@ const RootNavigations = (props) => {
         translucent={true}
         backgroundColor="transparent"
       />
-      {!props.isLogin ? (
-        <WelcomeScreens />
-      ) : (
-        <HomeStack.Navigator>
-          <HomeStack.Screen
-            options={{headerShown: false}}
-            name="Home"
-            component={HomeScreens}
-          />
-          <HomeStack.Screen
-            options={{headerShown: false}}
-            name="Settings"
-            component={SettingScreens}
-          />
-          <HomeStack.Screen
-            options={{headerShown: false}}
-            name="Add Drink"
-            component={AddDrinkScreens}
-          />
-        </HomeStack.Navigator>
-      )}
+
+      <HomeStack.Navigator>
+        <HomeStack.Screen
+          options={{headerShown: false}}
+          name="WelcomeScreens"
+          component={WelcomeScreens}
+        />
+        <HomeStack.Screen
+          options={{headerShown: false, headerLeft: null}}
+          name="Home"
+          component={HomeScreens}
+        />
+        <HomeStack.Screen
+          options={{headerShown: false}}
+          name="Settings"
+          component={SettingScreens}
+        />
+        <HomeStack.Screen
+          options={{headerShown: false}}
+          name="Add Drink"
+          component={AddDrinkScreens}
+        />
+      </HomeStack.Navigator>
     </>
   );
 };

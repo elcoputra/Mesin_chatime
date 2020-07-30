@@ -20,11 +20,12 @@ export const RegularInputComponent = (props) => {
   return (
     <Input
       label={props.label}
+      value={props.value}
       errorMessage={props.errorMessage}
       secureTextEntry={props.secureTextEntry}
       keyboardType={props.keyboardType}
       placeholder={props.placeholder}
-      onChange={props.onChange}
+      onChangeText={props.onChangeText}
       {...inputRegular}
     />
   );

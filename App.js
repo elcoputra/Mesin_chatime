@@ -14,22 +14,36 @@ import {View} from 'react-native';
 import {NavigationContainer} from '@react-navigation/native';
 import 'react-native-gesture-handler';
 
+import {StoreProvider, createStore} from 'easy-peasy';
+
 // Development
 import RootNavigations from './src/navigations/rootNavigations';
 // Development
 
+// apolo
+import {AppRegistry} from 'react-native';
+import {ApolloClient, InMemoryCache, ApolloProvider} from '@apollo/client';
+import {client} from './src/config/clientHelper';
+
+import model from './src/config/model';
+const store = createStore(model);
+
 const App = () => {
-  const [login, setLogin] = useState(true);
+  const [login, setLogin] = useState(false);
   return (
-    <View
-      style={{
-        height: '100%',
-        width: '100%',
-      }}>
-      <NavigationContainer>
-        <RootNavigations isLogin={login} />
-      </NavigationContainer>
-    </View>
+    <StoreProvider store={store}>
+      <View
+        style={{
+          height: '100%',
+          width: '100%',
+        }}>
+        <ApolloProvider client={client}>
+          <NavigationContainer>
+            <RootNavigations isLogin={login} />
+          </NavigationContainer>
+        </ApolloProvider>
+      </View>
+    </StoreProvider>
   );
 };
 

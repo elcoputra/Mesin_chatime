@@ -13,7 +13,6 @@ export const themeNative = StyleSheet.create({
   containerContent: {
     width: '100%',
     height: '100%',
-    padding: 10,
     backgroundColor: thridColor,
   },
   containerCard: {
@@ -26,16 +25,6 @@ export const themeNative = StyleSheet.create({
     marginTop: 10,
     marginBottom: 10,
     borderRadius: 25,
-    shadowColor: '#000',
-    alignItems: 'flex-start',
-    justifyContent: 'flex-start',
-    shadowOffset: {
-      width: 0,
-      height: 12,
-    },
-    shadowOpacity: 0.58,
-    shadowRadius: 5.0,
-    elevation: 24,
   },
   containerColumnCard: {
     flex: 1,
@@ -83,11 +72,6 @@ export const circleButton = {
 };
 
 export const header = {
-  containerStyle: {
-    backgroundColor: primaryColor,
-    borderWidth: 0,
-    borderBottomWidth: 0,
-  },
   leftContainerStyle: {flexGrow: 0.3},
   centerContainerStyle: {flexGrow: 0.6},
   rightContainerStyle: {flex: 0.1},
